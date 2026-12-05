@@ -1,0 +1,5032 @@
+{
+  "RMCL0004": {
+    "precip": 1.4,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394540,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479380,
+        "precip": 1.4
+      }
+    ],
+    "epoch": 1796479380
+  },
+  "RMCL0005": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394780,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479080,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479080
+  },
+  "RMCL0006": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0007": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364180,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394840,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0008": {
+    "precip": 0.4,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364501,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394508,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423290,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444307,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479692,
+        "precip": 0.4
+      }
+    ],
+    "epoch": 1796479692
+  },
+  "RMCL0009": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1795736280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795748400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795763640,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795802580,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795829100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795834800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795860120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795875300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795875300,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1795875300
+  },
+  "RMCL0010": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364060,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479260,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479260
+  },
+  "RMCL0011": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479680,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479680
+  },
+  "RMCL0012": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394720,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479740,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479740
+  },
+  "RMCL0013": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364180,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422860,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479800,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479800
+  },
+  "RMCL0018": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364540,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394900,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444520,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479200,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479200
+  },
+  "RMCL0020": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394540,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444580,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0021": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394720,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796418120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479380,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479380
+  },
+  "RMCL0022": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0023": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0026": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364540,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479680,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479680
+  },
+  "RMCL0027": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0028": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364240,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394840,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0029": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364495,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394502,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444297,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796476053,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796476053
+  },
+  "RMCL0030": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364240,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423040,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479440,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479440
+  },
+  "RMCL0031": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796266800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796273640,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423400,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796423400
+  },
+  "RMCL0032": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394780,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422860,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0033": {
+    "precip": 1.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 1.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0034": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0035": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1792026900,
+        "precip": 3.3
+      },
+      {
+        "epoch": 1792033200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792048560,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792070160,
+        "precip": 0.3
+      },
+      {
+        "epoch": 1792087500,
+        "precip": 0.3
+      },
+      {
+        "epoch": 1792101300,
+        "precip": 0.3
+      },
+      {
+        "epoch": 1792109700,
+        "precip": 0.3
+      },
+      {
+        "epoch": 1792119600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792129500,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792148700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792163700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792173000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792173000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1792173000,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1792173000
+  },
+  "RMCL0036": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0037": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0039": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364060,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422980,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479380,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479380
+  },
+  "RMCL0040": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0044": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479800,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479800
+  },
+  "RMCL0045": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364180,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0047": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0048": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0049": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0050": {
+    "precip": 0.3,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.3
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0051": {
+    "precip": 1.5,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 1.5
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0052": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0053": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0054": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796418420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0056": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0057": {
+    "precip": 6.3,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394720,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422920,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444520,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479320,
+        "precip": 6.3
+      }
+    ],
+    "epoch": 1796479320
+  },
+  "RMCL0058": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422860,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444520,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479380,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479380
+  },
+  "RMCL0059": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364497,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394496,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423296,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444297,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479696,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479696
+  },
+  "RMCL0060": {
+    "precip": 4.3,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 4.3
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0062": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364498,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394497,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423298,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444298,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479697,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479697
+  },
+  "RMCL0071": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364504,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394503,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423302,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444304,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479703,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479703
+  },
+  "RMCL0073": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1795057200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795065503,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795065503,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795065503,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1795065503
+  },
+  "RMCL0082": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364510,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394509,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423309,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444310,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479709,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479709
+  },
+  "RMCL0084": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423310,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444311,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479709,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479709
+  },
+  "RMCL0086": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364512,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394511,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423311,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444312,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479711,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479711
+  },
+  "RMCL0088": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1794970800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795044513,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1795044513
+  },
+  "RMCL0089": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364515,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394512,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423312,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444313,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479712,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479712
+  },
+  "RMCL0091": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364516,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394514,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423314,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444314,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479713,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479713
+  },
+  "RMCL0092": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364517,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394515,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423314,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444315,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479714,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479714
+  },
+  "RMCL0093": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364517,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394516,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423315,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444315,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479715,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479715
+  },
+  "RMCL0095": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394517,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423316,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444317,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479716,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479716
+  },
+  "RMCL0097": {
+    "precip": 38.1,
+    "historia": [
+      {
+        "epoch": 1784386758,
+        "precip": 13.0
+      },
+      {
+        "epoch": 1784390358,
+        "precip": 13.0
+      },
+      {
+        "epoch": 1784394561,
+        "precip": 13.0
+      },
+      {
+        "epoch": 1784401765,
+        "precip": 15.0
+      },
+      {
+        "epoch": 1784407759,
+        "precip": 15.3
+      },
+      {
+        "epoch": 1784411960,
+        "precip": 15.3
+      },
+      {
+        "epoch": 1784415562,
+        "precip": 15.3
+      },
+      {
+        "epoch": 1784419161,
+        "precip": 15.3
+      },
+      {
+        "epoch": 1784429367,
+        "precip": 15.3
+      },
+      {
+        "epoch": 1784433600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784441362,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784449762,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784457561,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784462961,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784468989,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784473163,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784477366,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784481560,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784488159,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784494161,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784498361,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784501965,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784505563,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784519958,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784520000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784530758,
+        "precip": 11.9
+      },
+      {
+        "epoch": 1784542759,
+        "precip": 23.1
+      },
+      {
+        "epoch": 1784553559,
+        "precip": 36.6
+      },
+      {
+        "epoch": 1784563159,
+        "precip": 38.1
+      }
+    ],
+    "epoch": 1784563159
+  },
+  "RMCL0098": {
+    "precip": 23.9,
+    "historia": [
+      {
+        "epoch": 1784386759,
+        "precip": 12.7
+      },
+      {
+        "epoch": 1784390359,
+        "precip": 12.7
+      },
+      {
+        "epoch": 1784394561,
+        "precip": 12.7
+      },
+      {
+        "epoch": 1784401766,
+        "precip": 13.5
+      },
+      {
+        "epoch": 1784407759,
+        "precip": 13.7
+      },
+      {
+        "epoch": 1784411962,
+        "precip": 13.7
+      },
+      {
+        "epoch": 1784415563,
+        "precip": 13.7
+      },
+      {
+        "epoch": 1784419161,
+        "precip": 13.7
+      },
+      {
+        "epoch": 1784429368,
+        "precip": 13.7
+      },
+      {
+        "epoch": 1784433600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784441362,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784449763,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784457562,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784462961,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784468989,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784473164,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784477367,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784481561,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784488159,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784494162,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784498361,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784501966,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784505563,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784519959,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784520000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784530758,
+        "precip": 7.1
+      },
+      {
+        "epoch": 1784542759,
+        "precip": 14.2
+      },
+      {
+        "epoch": 1784553559,
+        "precip": 23.6
+      },
+      {
+        "epoch": 1784563159,
+        "precip": 23.9
+      }
+    ],
+    "epoch": 1784563159
+  },
+  "RMCL0099": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364521,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394519,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423318,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444318,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479718,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479718
+  },
+  "RMCL0100": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1791415717,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791428400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791436121,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791461326,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791484730,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791502721,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791514800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791522531,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791547127,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791569321,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1791587347,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1791587347
+  },
+  "RMCL0101": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394520,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423319,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444320,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479719,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479719
+  },
+  "RMCL0102": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1793406520,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793415600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793429926,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793453323,
+        "precip": 0.5
+      },
+      {
+        "epoch": 1793470721,
+        "precip": 0.5
+      },
+      {
+        "epoch": 1793485127,
+        "precip": 0.5
+      },
+      {
+        "epoch": 1793498323,
+        "precip": 0.5
+      },
+      {
+        "epoch": 1793502000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793524132,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793548121,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793549927,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793549927,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1793549927
+  },
+  "RMCL0104": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394780,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479740,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479740
+  },
+  "RMCL0109": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364523,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394521,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423320,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444320,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479721,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479721
+  },
+  "RMCL0110": {
+    "precip": 0.3,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.3
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.3
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0111": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364523,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394521,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423321,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444321,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479721,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479721
+  },
+  "RMCL0112": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1784386620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784390220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784401620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784407620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784411820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784415420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784419020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784429220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784433600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784441220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784449620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784457420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784462820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784468820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784473020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784477220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784481420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784488020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784494020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784498220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784501820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784505420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784519820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784520000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784530620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784542620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784553420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1784563020,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1784563020
+  },
+  "RMCL0114": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364477,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394478,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423249,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444250,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796462851,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796462851
+  },
+  "RMCL0115": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796107661,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796180400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796185057,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796266800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796273858,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796273858
+  },
+  "RMCL0116": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364466,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394466,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423267,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444267,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479671,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479671
+  },
+  "RMCL0117": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364173,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394174,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422960,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796443960,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479361,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479361
+  },
+  "RMCL0118": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364467,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394467,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423268,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444270,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479670,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479670
+  },
+  "RMCL0119": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479676,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479676
+  },
+  "RMCL0120": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364465,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394467,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423267,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444268,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479669,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479669
+  },
+  "RMCL0121": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1793934000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793951858,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793980059,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794000459,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794015461,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794020400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794040661,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794046811,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794046811,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1794046811,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1794046811
+  },
+  "RMCL0122": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394475,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423260,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444262,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479678,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479678
+  },
+  "RMCL0123": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364456,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394456,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423256,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444257,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479656,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479656
+  },
+  "RMCL0124": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364507,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394507,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423308,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444308,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479695,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479695
+  },
+  "RMCL0125": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364477,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394478,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423278,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444257,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479657,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479657
+  },
+  "RMCL0127": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364465,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394465,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423265,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444265,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479667,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479667
+  },
+  "RMCL0128": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423260,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444259,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796475120,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796475120
+  },
+  "RMCL0129": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364477,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394477,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423276,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444278,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479677,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479677
+  },
+  "RMCL0130": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0131": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0133": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364466,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796387067,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796419630,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796472669,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796472669
+  },
+  "RMCL0134": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394465,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479672,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479672
+  },
+  "RMCL0135": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364455,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394456,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423256,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444271,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479672,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479672
+  },
+  "RMCL0136": {
+    "precip": 0.2,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364462,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796393982,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423265,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444265,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479666,
+        "precip": 0.2
+      }
+    ],
+    "epoch": 1796479666
+  },
+  "RMCL0137": {
+    "precip": 2.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364466,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394469,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423269,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444270,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479674,
+        "precip": 2.0
+      }
+    ],
+    "epoch": 1796479674
+  },
+  "RMCL0138": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796466900,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796466900
+  },
+  "RMCL0140": {
+    "precip": 1.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364455,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394455,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423255,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444255,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479656,
+        "precip": 1.0
+      }
+    ],
+    "epoch": 1796479656
+  },
+  "RMCL0141": {
+    "precip": 0.8,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364459,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394475,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423275,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444277,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479677,
+        "precip": 0.8
+      }
+    ],
+    "epoch": 1796479677
+  },
+  "RMCL0142": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364468,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394467,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423267,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444268,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479668,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479668
+  },
+  "RMCL0143": {
+    "precip": 0.4,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364463,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394479,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423279,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479669,
+        "precip": 0.4
+      }
+    ],
+    "epoch": 1796479669
+  },
+  "RMCL0144": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364472,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394472,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423272,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444272,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479674,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479674
+  },
+  "RMCL0145": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364457,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394475,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423276,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444275,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479676,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479676
+  },
+  "RMCL0147": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364479,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394448,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423279,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479681,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479681
+  },
+  "RMCL0148": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364482,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394484,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423284,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444284,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479685,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479685
+  },
+  "RMCL0149": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364478,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394456,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423275,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444275,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479681,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479681
+  },
+  "RMCL0150": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364475,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394475,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423275,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444276,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479676,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479676
+  },
+  "RMCL0151": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394481,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423281,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444281,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479671,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479671
+  },
+  "RMCL0152": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364474,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423259,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444259,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479659,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479659
+  },
+  "RMCL0153": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364479,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479681,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479681
+  },
+  "RMCL0154": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364463,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394465,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423266,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444266,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479682,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479682
+  },
+  "RMCL0155": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364468,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394470,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423271,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444272,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479662,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479662
+  },
+  "RMCL0156": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364468,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394471,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423271,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444272,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479674,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479674
+  },
+  "RMCL0157": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0158": {
+    "precip": 1.2,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364486,
+        "precip": 0.4
+      },
+      {
+        "epoch": 1796394457,
+        "precip": 0.4
+      },
+      {
+        "epoch": 1796423257,
+        "precip": 0.4
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796443686,
+        "precip": 0.6
+      },
+      {
+        "epoch": 1796479087,
+        "precip": 1.2
+      }
+    ],
+    "epoch": 1796479087
+  },
+  "RMCL0159": {
+    "precip": 1.6,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364467,
+        "precip": 9.0
+      },
+      {
+        "epoch": 1796394468,
+        "precip": 11.6
+      },
+      {
+        "epoch": 1796423267,
+        "precip": 11.6
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444267,
+        "precip": 0.2
+      },
+      {
+        "epoch": 1796479667,
+        "precip": 1.6
+      }
+    ],
+    "epoch": 1796479667
+  },
+  "RMCL0160": {
+    "precip": 2.6,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364467,
+        "precip": 0.6
+      },
+      {
+        "epoch": 1796394468,
+        "precip": 0.6
+      },
+      {
+        "epoch": 1796423267,
+        "precip": 0.6
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444266,
+        "precip": 1.8
+      },
+      {
+        "epoch": 1796479666,
+        "precip": 2.6
+      }
+    ],
+    "epoch": 1796479666
+  },
+  "RMCL0161": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364339,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394341,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423128,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444129,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479540,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479540
+  },
+  "RMCL0162": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479740,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479740
+  },
+  "RMCL0165": {
+    "precip": 0.5,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796418420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.5
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0166": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364523,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394521,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423321,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444322,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479722,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479722
+  },
+  "RMCL0167": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394480,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423340,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479260,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479260
+  },
+  "RMCL0168": {
+    "precip": 3.1,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 3.1
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0169": {
+    "precip": 2.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 2.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0170": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1795306620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795316400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795334820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795363620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795384020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795400220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795402800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795435620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795476420,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1795476420
+  },
+  "RMCL0172": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1793847600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793849820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793880420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793881020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793934000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793951820,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1793968620
+  },
+  "RMCL0173": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1793847600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793849760,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793880360,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793880960,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793934000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793951760,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793968620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1793968620
+  },
+  "RMCL0174": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0177": {
+    "precip": 0.2,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364487,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796385128,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423286,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444274,
+        "precip": 0.2
+      },
+      {
+        "epoch": 1796479674,
+        "precip": 0.2
+      }
+    ],
+    "epoch": 1796479674
+  },
+  "RMCL0179": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423264,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444266,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479666,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479666
+  },
+  "RMCL0180": {
+    "precip": 1.5,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 1.5
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0182": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0183": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1795306500,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795316400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795334700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795363500,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795383900,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795400100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795402800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795435500,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1795476300,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1795476300
+  },
+  "RMCL0184": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394300,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444160,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0185": {
+    "precip": 0.8,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364000,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796393700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422500,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479200,
+        "precip": 0.8
+      }
+    ],
+    "epoch": 1796479200
+  },
+  "RMCL0186": {
+    "precip": 0.3,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364524,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394522,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423321,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444322,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479722,
+        "precip": 0.3
+      }
+    ],
+    "epoch": 1796479722
+  },
+  "RMCL0187": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364524,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394522,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423322,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444322,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479722,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479722
+  },
+  "RMCL0188": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364120,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394720,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796422920,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444580,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479440,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479440
+  },
+  "RMCL0190": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364180,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394780,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423040,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479500,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479500
+  },
+  "RMCL0191": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796390460,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479440,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479440
+  },
+  "RMCL0193": {
+    "precip": 0.6,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.6
+      }
+    ],
+    "epoch": 1796479620
+  },
+  "RMCL0194": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364482,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394495,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423302,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444270,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479726,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479726
+  },
+  "RMCL0195": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364060,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394900,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423100,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444700,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479560,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479560
+  },
+  "RMCL0196": {
+    "precip": 0.1,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364525,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394523,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423322,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444323,
+        "precip": 0.1
+      },
+      {
+        "epoch": 1796479723,
+        "precip": 0.1
+      }
+    ],
+    "epoch": 1796479723
+  },
+  "RMCL0197": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1793131020,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793144220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793156400,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793162220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793185620,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793210280,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793226420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793240220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793242800,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793267220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1793292420,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1793292420
+  },
+  "RMCL0198": {
+    "precip": 0.0,
+    "historia": [
+      {
+        "epoch": 1796353200,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796364420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796394420,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796423220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796439600,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796444220,
+        "precip": 0.0
+      },
+      {
+        "epoch": 1796479620,
+        "precip": 0.0
+      }
+    ],
+    "epoch": 1796479620
+  }
+}
